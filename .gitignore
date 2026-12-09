@@ -87,3 +87,15 @@ tmp/
 transcripts/
 raw_transcripts/
 *.txt
+
+# Root-level scratch scripts & temporary archive duplicates
+/check_typos.py
+/scratch_analyze.py
+/08_Practical_Application_2.zip
+/opencap-boxing-analysis.zip
+/2026-10-24_lecture-notes.md
+/KakaoTalk_20261106_141615893.jpg
+/OpenCap Monocular.pdf
+/judge_graphic.png
+/성과물 발표 회고*
+/스포에듀_*
